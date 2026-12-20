@@ -10,7 +10,7 @@
 <p align="center"> ╰── ⋅ ⋅ ── ⋅ ⋅ ── 𓆩⟡𓆪 ── ⋅ ⋅ ── ⋅ ⋅ ──╯ </p>
   
 <p align="center">
-  <a href="https://whizpercode.straw.page/">strawpage</a> . <a href="https://whizpercode.straw.page/">atabook</a> . <a href="https://x.com/whizpercode">twitter</a> . <a href="https://www.tumblr.com/whizpercode">tumblr</a>
+  <a href="https://whizpercode.straw.page/">strawpage</a> . <a href="https://whizpercode.atabook.org/">atabook</a> . <a href="https://x.com/whizpercode">twitter</a> . <a href="https://www.tumblr.com/whizpercode">tumblr</a>
 </p>
 
 <p align="center"> <img src="https://64.media.tumblr.com/ef53d5b45f566d1ae98ea7be7acc5ec2/31bc826071a25818-5c/s1280x1920/f87d0413f92fa7c14d55743575a0ba94b6fc2017.gifv" width="640" height="40"/> </p>
