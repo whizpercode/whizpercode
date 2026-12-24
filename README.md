@@ -6,6 +6,7 @@
   
 <p align="center"> MARSH / CAM ⋅ ⋅ <img src="https://64.media.tumblr.com/48826112a0d6e670bacf0b82630a45a3/c6e913aea8c8a172-a8/s75x75_c1/1b303922511b7d81399c43e6c970e3560ee8962f.gifv" /> ⋅ ⋅ 19 y/o (5/31) </p>
 <p align="center"> <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0b1cb6ed-b614-4d6f-a792-6e2d2db50e49/djex9lf-c3664675-64d1-4a66-8f38-b9403f6cc065.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8wYjFjYjZlZC1iNjE0LTRkNmYtYTc5Mi02ZTJkMmRiNTBlNDkvZGpleDlsZi1jMzY2NDY3NS02NGQxLTRhNjYtOGYzOC1iOTQwM2Y2Y2MwNjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.NhCLNTyDdJAhTa1zIa14KFqF3LK4lySJCri7Uj-mnbE" />  </p>
+<p align="center">  MASSIVE MULTISHIPPER (esp w blot, brusha, n astro) but i really like paintedcandle (brusha + waxwell) and vengefulknight (soulvester + shrimpo) . my rarepairs ❤ </p>
 
 <p align="center"> ╰── ⋅ ⋅ ── ⋅ ⋅ ── 𓆩⟡𓆪 ── ⋅ ⋅ ── ⋅ ⋅ ──╯ </p>
   
